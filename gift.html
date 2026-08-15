@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Raksha Bandhan Dada 😂</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#fff8e7;
+    color:#222;
+    overflow-x:hidden;
+}
+
+/* ---------------- HERO ---------------- */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:30px 20px;
+    background:
+        radial-gradient(circle at 10% 20%, #ffd166 0, transparent 25%),
+        radial-gradient(circle at 90% 80%, #ff6b6b 0, transparent 25%),
+        linear-gradient(135deg,#fff3a8,#ffd6e0);
+    position:relative;
+    overflow:hidden;
+}
+
+.hero-content{
+    max-width:850px;
+    z-index:2;
+}
+
+.emoji-big{
+    font-size:80px;
+    animation:bounce 1.5s infinite;
+}
+
+@keyframes bounce{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-15px);}
+}
+
+.hero h1{
+    font-size:clamp(45px,10vw,90px);
+    color:#ff3d68;
+    margin:15px 0;
+    text-shadow:4px 4px 0 #fff;
+}
+
+.hero h2{
+    font-size:clamp(20px,5vw,32px);
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    line-height:1.6;
+    max-width:650px;
+    margin:auto;
+}
+
+.btn{
+    margin-top:30px;
+    padding:16px 32px;
+    border:none;
+    border-radius:50px;
+    background:#111;
+    color:#fff;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.25s;
+    box-shadow:6px 6px 0 #ff3d68;
+}
+
+.btn:hover{
+    transform:translate(-3px,-3px);
+    box-shadow:10px 10px 0 #ff3d68;
+}
+
+/* Floating emojis */
+
+.floating{
+    position:absolute;
+    font-size:35px;
+    animation:float 8s linear infinite;
+    opacity:.7;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(110vh) rotate(0);
+    }
+    to{
+        transform:translateY(-120vh) rotate(360deg);
+    }
+}
+
+/* ---------------- COMMON ---------------- */
+
+section{
+    padding:90px 20px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.title h2{
+    font-size:clamp(35px,7vw,60px);
+    color:#ff3d68;
+    margin-bottom:10px;
+}
+
+.title p{
+    font-size:18px;
+}
+
+/* ---------------- ROAST ---------------- */
+
+.roast{
+    background:#111;
+    color:white;
+}
+
+.roast .title h2{
+    color:#ffd166;
+}
+
+.roast .title p{
+    color:#ddd;
+}
+
+.roast-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.card{
+    background:#222;
+    border:3px solid #333;
+    padding:30px 20px;
+    border-radius:20px;
+    text-align:center;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:rotate(-2deg) scale(1.04);
+    border-color:#ff3d68;
+}
+
+.card .icon{
+    font-size:55px;
+    margin-bottom:15px;
+}
+
+.card h3{
+    color:#ffd166;
+    font-size:24px;
+    margin-bottom:12px;
+}
+
+.card p{
+    color:#ddd;
+    line-height:1.6;
+}
+
+/* ---------------- FAKE STATS ---------------- */
+
+.stats{
+    background:#fff;
+}
+
+.stat-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+    max-width:850px;
+    margin:auto;
+}
+
+.stat{
+    background:#fff3a8;
+    padding:25px;
+    border-radius:20px;
+    border:3px solid #111;
+}
+
+.stat-top{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:12px;
+    font-weight:bold;
+}
+
+.bar{
+    height:20px;
+    background:#eee;
+    border-radius:20px;
+    overflow:hidden;
+    border:2px solid #111;
+}
+
+.fill{
+    height:100%;
+    background:#ff3d68;
+    border-radius:20px;
+}
+
+/* ---------------- CRIMINAL RECORD ---------------- */
+
+.crime{
+    background:#ffd6e0;
+}
+
+.record{
+    max-width:850px;
+    margin:auto;
+    background:#fff;
+    border:4px solid #111;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:10px 10px 0 #111;
+}
+
+.record h3{
+    text-align:center;
+    font-size:35px;
+    margin-bottom:30px;
+}
+
+.crime-item{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:15px;
+    border-bottom:2px dashed #aaa;
+    font-size:18px;
+}
+
+.crime-item:last-child{
+    border-bottom:none;
+}
+
+.crime-number{
+    background:#ff3d68;
+    color:#fff;
+    min-width:40px;
+    height:40px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
+}
+
+/* ---------------- AWARD ---------------- */
+
+.award{
+    text-align:center;
+    background:#ffd166;
+}
+
+.trophy{
+    font-size:100px;
+    animation:shake 1s infinite;
+}
+
+@keyframes shake{
+    0%,100%{transform:rotate(0);}
+    25%{transform:rotate(-8deg);}
+    75%{transform:rotate(8deg);}
+}
+
+.award h2{
+    font-size:clamp(35px,7vw,65px);
+    margin:20px 0;
+}
+
+.award-box{
+    max-width:700px;
+    margin:auto;
+    background:#fff;
+    border:5px solid #111;
+    padding:35px;
+    border-radius:25px;
+    box-shadow:10px 10px 0 #111;
+}
+
+.award-box p{
+    font-size:20px;
+    line-height:1.7;
+}
+
+/* ---------------- GIFT ---------------- */
+
+.gift-section{
+    min-height:80vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    background:
+        radial-gradient(circle,#fff 2px,transparent 3px),
+        #ff3d68;
+    background-size:30px 30px;
+}
+
+.gift-box{
+    background:#fff;
+    padding:40px 25px;
+    border-radius:30px;
+    max-width:700px;
+    box-shadow:12px 12px 0 #111;
+}
+
+.gift{
+    font-size:120px;
+    cursor:pointer;
+    transition:.3s;
+    display:block;
+}
+
+.gift:hover{
+    transform:scale(1.15) rotate(8deg);
+}
+
+.gift-message{
+    display:none;
+    margin-top:30px;
+    animation:appear .6s ease;
+}
+
+.gift-message.show{
+    display:block;
+}
+
+@keyframes appear{
+    from{
+        opacity:0;
+        transform:scale(.5);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+.gift-message h2{
+    font-size:45px;
+    color:#ff3d68;
+    margin-bottom:15px;
+}
+
+.gift-message p{
+    font-size:22px;
+    line-height:1.6;
+}
+
+/* ---------------- FOOTER ---------------- */
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+footer h2{
+    color:#ffd166;
+    margin-bottom:10px;
+}
+
+footer p{
+    color:#bbb;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+@media(max-width:800px){
+
+    .roast-grid{
+        grid-template-columns:1fr;
+    }
+
+    .stat-grid{
+        grid-template-columns:1fr;
+    }
+
+    .record{
+        padding:20px;
+        box-shadow:6px 6px 0 #111;
+    }
+
+    .crime-item{
+        font-size:16px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="floating" style="left:5%;animation-delay:0s;">😂</div>
+    <div class="floating" style="left:20%;animation-delay:2s;">🤣</div>
+    <div class="floating" style="left:40%;animation-delay:4s;">💀</div>
+    <div class="floating" style="left:60%;animation-delay:1s;">🪢</div>
+    <div class="floating" style="left:80%;animation-delay:3s;">😂</div>
+    <div class="floating" style="left:95%;animation-delay:5s;">💸</div>
+
+    <div class="hero-content">
+
+        <div class="emoji-big">🪢</div>
+
+        <h2>🚨 IMPORTANT ANNOUNCEMENT 🚨</h2>
+
+        <h1>HEY DADA 😂</h1>
+
+        <p>
+            Congratulations! You have officially survived
+            another year of being my brother.
+        </p>
+
+        <p>
+            Honestly... I don't know how you did it. 💀
+        </p>
+
+        <button class="btn" onclick="scrollToSection('roast')">
+            Start The Investigation 🔍
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ROAST ================= -->
+
+<section class="roast" id="roast">
+
+    <div class="container">
+
+        <div class="title">
+
+            <h2>THE ROASTING BEGINS 🔥</h2>
+
+            <p>
+                Sorry Dada, but you agreed to be my brother.
+                No refunds.
+            </p>
+
+        </div>
+
+
+        <div class="roast-grid">
+
+            <div class="card">
+
+                <div class="icon">😤</div>
+
+                <h3>Professional Annoyer</h3>
+
+                <p>
+                    You have spent years developing
+                    advanced techniques to irritate me.
+                    Respect the dedication.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="icon">📺</div>
+
+                <h3>Remote Control Criminal</h3>
+
+                <p>
+                    Somehow the TV remote disappears
+                    whenever I want to watch something.
+                    Suspicious. Very suspicious.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="icon">🍕</div>
+
+                <h3>Food Destroyer</h3>
+
+                <p>
+                    "I'm not hungry."
+
+                    Five minutes later:
+
+                    WHERE DID MY FOOD GO?!
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= STATS ================= -->
+
+<section class="stats">
+
+    <div class="container">
+
+        <div class="title">
+
+            <h2>DADA'S OFFICIAL STATS 📊</h2>
+
+            <p>
+                Scientifically calculated. Probably.
+            </p>
+
+        </div>
+
+
+        <div class="stat-grid">
+
+
+            <div class="stat">
+
+                <div class="stat-top">
+                    <span>Annoying Level</span>
+                    <span>97%</span>
+                </div>
+
+                <div class="bar">
+                    <div class="fill" style="width:97%"></div>
+                </div>
+
+            </div>
+
+
+            <div class="stat">
+
+                <div class="stat-top">
+                    <span>Acting Innocent</span>
+                    <span>99%</span>
+                </div>
+
+                <div class="bar">
+                    <div class="fill" style="width:99%"></div>
+                </div>
+
+            </div>
+
+
+            <div class="stat">
+
+                <div class="stat-top">
+                    <span>Stealing Food</span>
+                    <span>94%</span>
+                </div>
+
+                <div class="bar">
+                    <div class="fill" style="width:94%"></div>
+                </div>
+
+            </div>
+
+
+            <div class="stat">
+
+                <div class="stat-top">
+                    <span>Giving Advice Nobody Asked For</span>
+                    <span>100%</span>
+                </div>
+
+                <div class="bar">
+                    <div class="fill" style="width:100%"></div>
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CRIMINAL RECORD ================= -->
+
+<section class="crime">
+
+    <div class="container">
+
+        <div class="title">
+
+            <h2>🚨 DADA'S CRIMINAL RECORD 🚨</h2>
+
+            <p>
+                The evidence speaks for itself.
+            </p>
+
+        </div>
+
+
+        <div class="record">
+
+            <h3>CASE FILE #DADA-001</h3>
+
+
+            <div class="crime-item">
+
+                <div class="crime-number">1</div>
+
+                <div>
+                    <b>Stealing food</b><br>
+                    "I was just tasting it." — Dada
+                </div>
+
+            </div>
+
+
+            <div class="crime-item">
+
+                <div class="crime-number">2</div>
+
+                <div>
+                    <b>Annoying sibling</b><br>
+                    Repeated offence. No signs of stopping.
+                </div>
+
+            </div>
+
+
+            <div class="crime-item">
+
+                <div class="crime-number">3</div>
+
+                <div>
+                    <b>Giving unwanted advice</b><br>
+                    Nobody asked. He continued anyway.
+                </div>
+
+            </div>
+
+
+            <div class="crime-item">
+
+                <div class="crime-number">4</div>
+
+                <div>
+                    <b>Stealing the charger</b><br>
+                    Charger mysteriously disappeared again.
+                </div>
+
+            </div>
+
+
+            <div class="crime-item">
+
+                <div class="crime-number">5</div>
+
+                <div>
+                    <b>Being older than me</b><br>
+                    Honestly, this one is just unfair.
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= AWARD ================= -->
+
+<section class="award">
+
+    <div class="container">
+
+        <div class="trophy">
+            🏆
+        </div>
+
+        <h2>THE AWARD GOES TO...</h2>
+
+
+        <div class="award-box">
+
+            <h2>🥁 DADA — SANDIP 🥁</h2>
+
+            <p>
+                For outstanding achievements in:
+            </p>
+
+            <br>
+
+            <p>
+                😂 Annoying people<br>
+                🍕 Eating other people's food<br>
+                😎 Acting like the boss<br>
+                🗣️ Giving unnecessary lectures<br>
+                🤡 Being ridiculous
+            </p>
+
+            <br>
+
+            <p>
+                <b>
+                    Congratulations on being the
+                    World's Okayest Brother!
+                </b>
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= GIFT ================= -->
+
+<section class="gift-section">
+
+    <div class="gift-box">
+
+        <h2>🎁 YOUR RAKSHA BANDHAN GIFT</h2>
+
+        <p>
+            Dada, I got you something REALLY special...
+        </p>
+
+
+        <div
+            class="gift"
+            onclick="openGift()"
+            title="Click the gift"
+        >
+            🎁
+        </div>
+
+
+        <button class="btn" onclick="openGift()">
+            OPEN MY GIFT 😍
+        </button>
+
+
+        <div
+            class="gift-message"
+            id="giftMessage"
+        >
+
+            <h2>HAHAHAHA 😂</h2>
+
+            <p>
+                YOUR GIFT IS...
+            </p>
+
+            <br>
+
+            <h1 style="font-size:60px;">
+                NOTHING. 💀
+            </h1>
+
+            <br>
+
+            <p>
+                But since it's Raksha Bandhan...
+                I'll accept <b>₹500</b> instead. 😌💸
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <h2>
+        HAPPY RAKSHA BANDHAN DADA 🪢😂
+    </h2>
+
+    <p>
+        Made with 10% love and 90% roasting.
+    </p>
+
+    <p>
+        — Your favourite sibling 😎
+    </p>
+
+</footer>
+
+
+<script>
+
+/* Smooth scrolling */
+
+function scrollToSection(id){
+
+    document.getElementById(id).scrollIntoView({
+        behavior:"smooth"
+    });
+
+}
+
+
+/* Gift */
+
+function openGift(){
+
+    const message =
+        document.getElementById("giftMessage");
+
+    message.classList.add("show");
+
+    createConfetti();
+
+}
+
+
+/* Confetti */
+
+function createConfetti(){
+
+    const emojis = [
+        "😂",
+        "🤣",
+        "💀",
+        "💸",
+        "🎉",
+        "🪢",
+        "🏆"
+    ];
+
+    for(let i=0;i<80;i++){
+
+        const piece =
+            document.createElement("div");
+
+        piece.innerText =
+            emojis[
+                Math.floor(
+                    Math.random()*emojis.length
+                )
+            ];
+
+        piece.style.position="fixed";
+
+        piece.style.left =
+            Math.random()*100+"vw";
+
+        piece.style.top="-50px";
+
+        piece.style.fontSize =
+            (15+Math.random()*25)+"px";
+
+        piece.style.zIndex="9999";
+
+        piece.style.pointerEvents="none";
+
+        document.body.appendChild(piece);
+
+
+        const duration =
+            1500 + Math.random()*2500;
+
+
+        piece.animate(
+
+            [
+                {
+                    transform:"translateY(0) rotate(0)",
+                    opacity:1
+                },
+
+                {
+                    transform:
+                    `translateY(110vh) rotate(${Math.random()*720}deg)`,
+                    opacity:0
+                }
+            ],
+
+            {
+                duration:duration,
+                easing:"ease-out"
+            }
+
+        );
+
+
+        setTimeout(
+            ()=>piece.remove(),
+            duration
+        );
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
